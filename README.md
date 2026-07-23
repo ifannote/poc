@@ -4,14 +4,6 @@
 免责声明：
 文中所有涉及的内容均不针对任何厂商或个人，同时由于传播、利用文中所发布的技术或工具造成的任何直接或者间接的后果及损失，均由使用者本人承担。
 
-欢迎各位师傅加入交流群一起交流，公众号：深潜sec安全团队，（群满需要邀请加入，可以加本人微信）
-
-![image](https://github.com/user-attachments/assets/a2b045ed-2231-47ff-87f9-d325fe73157d)
-
-公众号
-<img width="960" height="960" alt="image" src="https://github.com/user-attachments/assets/7e49f43f-cf15-492a-b98d-ad0357192b26" />
-
-
 # 漏洞收集
 收集整理漏洞EXP/POC,大部分漏洞来源网络
 
